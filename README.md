@@ -23,17 +23,6 @@ b. Install PyTorch and torchvision following the [official instructions.](https:
 ```
 conda install pytorch==1.10.1 torchvision==0.11.2 torchaudio==0.10.1 cudatoolkit=11.3 -c pytorch -c conda-forge
 ```
-c. Clone the AOFS repository.
-```
-git clone https://github.com/lalalayong/AOFS.git
-```
-d. Install AOFS.
-
-```python 
-pip install -r requirements.txt
-cd utils/nms_rotated
-python setup.py develop  #or "pip install -v -e ."
-```
 
 ## 1.3 Install DOTA_devkit(Custom) 
 ```
