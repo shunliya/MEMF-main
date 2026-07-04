@@ -1,4 +1,4 @@
-# AOFS: Arbitrary Oriented Few-Shot Object Detection in Remote Sensing Images
+# MEMF：Multimodal Feature Enhancement and Multiscale Adaptive Fusion Framework
 # Model
 ![Architecture](./docs/Architecture.png)
 
